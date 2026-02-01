@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dark Mode</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+
+    <!-- Favicon estándar para navegadores -->
+    <link rel="shortcut icon" type="image/png" sizes="32x32" href="assets/public/favicon-32.png">
+
+    <!-- Favicon para navegadores más antiguos o tamaños pequeños -->
+    <link rel="shortcut icon" type="image/png" sizes="16x16" href="assets/public/favicon-16.png">
+
+    <!-- Para dispositivos Apple (iOS) 180x180 -->
+    <link rel="apple-touch-icon" sizes="96x96" href="assets/public/favicon-96.png">
+
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+</head>
+
+<body id="inicio">
+    <!-- HEADER: Cabecera principal del sitio -->
+    <header>
+        <h1>Blog de Desarrollo</h1>
+        <p>Comparte tus conocimientos sobre tecnología web</p>
+    </header>
+
+    <!-- NAV: Navegación principal -->
+    <nav class="navbar glass-panel" aria-label="Navegación principal">
+        <a href="index.html" class="logo">JH.<span class="logo-acent">dev</span></a>
+        <ul class="nav-links">
+            <li><a href="#inicio" class="active">Inicio</a></li>
+            <li><a href="#articulos">Artículos</a></li>
+            <li><a href="#categorias">Categorías</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="theme-btn"><i class="ph ph-sun"></i></button>
+            <button class="menu-btn"><i class="ph ph-list"></i></button>
+        </div>
+    </nav>
+
+    <div class="menu-overlay"></div>
+
+    <!-- MAIN: Contenido principal de la página -->
+    <main>
+        <!-- SECTION: Agrupa artículos relacionados temáticamente -->
+        <section id="articulos">
+            <h2>Últimos Artículos</h2>
+
+            <!-- ARTICLE: Contenido independiente y reutilizable -->
+            <article>
+                <h3>Introducción a HTML Semántico</h3>
+                <div class="meta">
+                    <span>📅 <time datetime="2026-01-28">28 de enero de 2026</time></span>
+                    <span>✍️ Autor: Juan Pérez</span>
+                    <span>🏷️ Categoría: HTML</span>
+                </div>
+                <p>
+                    HTML semántico es fundamental para crear páginas web accesibles y bien estructuradas.
+                    En este artículo aprenderás a usar correctamente las etiquetas semánticas como header,
+                    nav, main, section, article y footer.
+                </p>
+                <p>
+                    La semántica en HTML no solo mejora la accesibilidad para lectores de pantalla,
+                    sino que también ayuda a los motores de búsqueda a entender mejor el contenido de tu página.
+                </p>
+                <a href="#" class="read-more">Leer más →</a>
+            </article>
+
+            <article>
+                <h3>Mejores Prácticas de Accesibilidad Web</h3>
+                <div class="meta">
+                    <span>📅 <time datetime="2026-01-25">25 de enero de 2026</time></span>
+                    <span>✍️ Autor: María González</span>
+                    <span>🏷️ Categoría: Accesibilidad</span>
+                </div>
+                <p>
+                    La accesibilidad web es una responsabilidad de todos los desarrolladores.
+                    Debemos asegurar que nuestras aplicaciones sean usables por todas las personas,
+                    incluyendo aquellas con discapacidades visuales, auditivas o motoras.
+                </p>
+                <p>
+                    Implementar ARIA labels, contraste adecuado de colores y navegación por teclado
+                    son solo algunas de las mejores prácticas que debes considerar.
+                </p>
+                <a href="#" class="read-more">Leer más →</a>
+            </article>
+
+            <article>
+                <h3>CSS Grid vs Flexbox: ¿Cuándo usar cada uno?</h3>
+                <div class="meta">
+                    <span>📅 <time datetime="2026-01-22">22 de enero de 2026</time></span>
+                    <span>✍️ Autor: Carlos López</span>
+                    <span>🏷️ Categoría: CSS</span>
+                </div>
+                <p>
+                    CSS Grid y Flexbox son dos herramientas poderosas para el layout en CSS3.
+                    Aunque pueden parecer similares, cada una tiene sus casos de uso específicos.
+                </p>
+                <p>
+                    Flexbox es ideal para layouts unidimensionales (filas o columnas),
+                    mientras que CSS Grid es perfecto para layouts bidimensionales más complejos.
+                </p>
+                <a href="#" class="read-more">Leer más →</a>
+            </article>
+
+        </section>
+
+        <!-- SECTION adicional: Categorías -->
+        <section id="categorias">
+            <h2>Categorías Populares</h2>
+
+            <article>
+                <h3>JavaScript Avanzado</h3>
+                <div class="meta">
+                    <span>📚 12 artículos</span>
+                </div>
+                <p>
+                    Explora conceptos avanzados de JavaScript como closures, prototipos,
+                    promesas y async/await.
+                </p>
+                <a href="#" class="read-more">Ver categoría →</a>
+            </article>
+
+            <article>
+                <h3>Frameworks Frontend</h3>
+                <div class="meta">
+                    <span>📚 18 artículos</span>
+                </div>
+                <p>
+                    Aprende sobre React, Vue, Angular y otros frameworks populares
+                    para desarrollo frontend moderno.
+                </p>
+                <a href="#" class="read-more">Ver categoría →</a>
+            </article>
+
+        </section>
+
+    </main>
+
+    <!-- FOOTER: Pie de página -->
+    <footer id="contacto">
+        <p>&copy; 2026 Mi Blog de Desarrollo. Todos los derechos reservados.</p>
+        <p>
+            Contacto:
+            <a href="mailto:codedestructuring@gmail.com">Enviar correo</a> |
+            <a href="https://twitter.com/jhondevel">X</a> |
+            <a href="https://github.com/jhondevel">Git</a>
+        </p>
+        <p>
+            <a href="#inicio">↑ Volver al inicio</a>
+        </p>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
